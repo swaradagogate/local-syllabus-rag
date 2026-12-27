@@ -1,0 +1,26 @@
+﻿ID,Level,Question
+1,easy,What is the course code of Machine Learning?
+2,easy,How many credits does Data Engineering have?
+3,easy,Which semester has the Database Management Lab?
+4,easy,What is the course code of Data Engineering?
+5,easy,How many credits does Database Management Systems have?
+6,easy,What is the course code of Database Management Systems?
+7,easy,Which semester includes Python Programming?
+8,easy,How many total credits are listed for Semester I?
+9,easy,What is the course code of Python Programming Lab?
+10,easy,How many units are listed in the Data Engineering syllabus?
+11,hard,What does the first unit of Data Engineering cover?
+12,hard,How does the Data Engineering syllabus describe the data engineering lifecycle?
+13,hard,How does the Data Engineering course handle batch versus streaming data ingestion?
+14,hard,What does Unit III of Data Engineering say about distributed storage and big data processing?
+15,hard,Which cloud and DevOps tools appear in the Data Engineering syllabus?
+16,hard,What does the Data Engineering syllabus say about data quality and governance?
+17,hard,What does the first unit of Database Management Systems cover?
+18,hard,What does the Database Management Systems course say about transactions and concurrency?
+19,hard,What NoSQL topics does the Database Management Systems course cover?
+20,hard,How are the marks divided for the Data Engineering course?
+21,not_in_doc,What is the admission fee for this programme?
+22,not_in_doc,Who is the current head of the Department of Computer Applications?
+23,not_in_doc,What is the last date to apply for admission?
+24,not_in_doc,How many seats are available in the programme?
+25,not_in_doc,What is the placement percentage of graduates from this programme?
